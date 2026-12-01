@@ -1,44 +1,34 @@
-# Бани на реке Медвенка
+# Хутор «Русский лес» — бани на реке Медвенка
 
-Сайт-визитка бань на дровах у реки Медвенка (Лапино, МО).
-Vite + React + TypeScript + React Router. Три страницы: Главная, Хутор, Бани.
+Сайт на чистом HTML + CSS + JavaScript. Без сборки, без npm — файлы можно
+залить на любой хостинг как есть или просто открыть `index.html` в браузере.
 
-## Запуск
+## Страницы
+
+| Файл | Что это |
+|---|---|
+| `index.html` | Главная |
+| `hutor.html` | О хуторе |
+| `bani.html` | Все бани, банщик, цены |
+| `banya.html?id=bolshaya` / `malaya` / `nizhnyaya` | Страница одной бани (с памяткой допов) |
+| `nomer.html?id=standart` / `semeyny` | Страница номера |
+| `pamyatka.html` | Памятки в бани для печати (A5, по листу на баню). `?id=malaya` — только одна |
+
+## Где что править
+
+- `js/data.js` — **все цены и тексты**: бани, номера, допы в памятке
+  (`EXTRAS`), телефоны (`SITE`). Поле `only` у допа — в каких банях он есть
+  (камин — Большая и Нижняя, костёр — только Нижняя, у реки).
+- `js/main.js` — шапка, подвал, форма брони, контакты, слайдеры, анимации,
+  сборка страниц бани/номера и памятки.
+- `css/styles.css` — все стили.
+- `photos/` — фотографии.
+
+## Локальный просмотр
 
 ```bash
-npm install
-npm run dev      # дев-сервер
-npm run build    # продакшн-сборка в dist/
-npm run preview  # предпросмотр сборки
+python3 -m http.server 5174
 ```
 
-## Структура
-
-```
-src/
-  main.tsx            точка входа
-  App.tsx             роутер + провайдер брони + ScrollToTop
-  styles.css          вся дизайн-система (огонь+вода, Forum/Manrope)
-  booking.tsx         контекст бронирования (useBooking)
-  hooks.ts            useScrollReveal — анимация появления
-  data/baths.ts       данные бань (правьте цены/описания здесь)
-  components/         Nav, Footer, BookingModal, BathCard, BathDetail,
-                      Raccoon, Contact, Ph, RiverLine, Arrow
-  pages/              Home, Hutor, Bani
-```
-
-## Что заменить под боевой запуск
-
-- **Фото/видео.** Везде компонент `<Ph label="...">` — это плейсхолдеры.
-  Меняйте на `<img>`/`<video>` со своими файлами (положите в `public/` или `src/assets`).
-- **Бронирование.** Форма в `components/BookingModal.tsx` собирает имя/телефон/баню
-  и показывает «Спасибо». Реальная отправка — в функции `submit()` (см. `// TODO`).
-  Логично слать заявку в Telegram-бота через `fetch` на ваш бэкенд/Bot API.
-- **Карта.** Сейчас OpenStreetMap по координатам Лапино (`components/Contact.tsx`).
-  Можно заменить на встраивание Яндекс.Карт с точным адресом.
-- **Цены и тексты бань** правятся в одном месте — `data/baths.ts`.
-
-## Деплой
-
-Статика из `dist/` — на любой хостинг (Vercel, Netlify, Cloudflare Pages, обычный nginx).
-Для роутинга нужен SPA-fallback на `index.html` (на Vercel/Netlify — из коробки).
+и открыть http://localhost:5174
+# baninareke

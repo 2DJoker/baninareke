@@ -1,16 +1,392 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Хутор Русский лес — на реке Медвенка, Лапино</title>
-    <meta name="description" content="Хутор «Русский лес» у реки Медвенка в Лапино: номера для ночёвки, беседки, бани на дровах, веранда для праздников и встреча с енотом." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хутор Русский лес — на реке Медвенка, Лапино</title>
+  <meta name="description" content="Хутор «Русский лес» у реки Медвенка в Лапино: номера для ночёвки, беседки, бани на дровах, веранда для праздников и встреча с енотом.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__media"><div class="ph ph--img"><img src="photos/h-house.jpg" alt="Гостевой дом хутора в летних цветах"></div></div>
+    <div class="hero__inner">
+      <span class="eyebrow ember">На реке Медвенка · Московская область</span>
+      <h1>Хутор<br><em>Русский лес</em></h1>
+      <p class="hero__sub">
+        Крестьянско-фермерское хозяйство здоровья, спокойствия и радости.
+        Площадки для праздников, банный комплекс на дровах и гостевые
+        номера — у воды, вдали от суеты.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--solid btn--phone" href="tel:+79936140645">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          +7 (993) 614-06-45
+        </a>
+        <button class="btn btn--ghost" data-book="">Забронировать</button>
+        <a class="btn btn--ghost" href="#events">Эвент-локации</a>
+        <a class="btn btn--ghost" href="#bani">Бани</a>
+        <a class="btn btn--ghost" href="#rooms">Номера</a>
+        <a class="btn btn--ghost" href="#travnik">Дед-травовед</a>
+      </div>
+      <div class="hero__meta">
+        <div class="chip"><span class="dot"></span><b>4,8</b> рейтинг в Яндексе</div>
+        <div class="chip"><span class="dot"></span><b>4,8</b> рейтинг в 2ГИС</div>
+        <div class="chip">Ежедневно с 10:00 до 23:00</div>
+      </div>
+    </div>
+    <div class="scrollcue">листайте вниз</div>
+  </section>
+
+  <div data-river></div>
+
+  <!-- О ХУТОРЕ -->
+  <section class="section">
+    <div class="container split">
+      <div class="ph ph--img reveal"><img src="photos/windows.jpg" alt="Вид на лес из окна большой бани за травяным чаем и цветами" loading="lazy"></div>
+      <div class="split__body reveal">
+        <span class="eyebrow">О месте</span>
+        <h2>Свой хутор на берегу, а не банный конвейер</h2>
+        <p>
+          У нас отмечают праздники на веранде и в горнице с русской печкой,
+          парятся в банях на дровах, жарят шашлык в беседках и остаются на
+          ночь в гостевых номерах. Всё по-домашнему — без суеты и
+          соседей за стенкой.
+        </p>
+        <p>
+          Летом — река и природа за окном, зимой — снег и жар печи. А ещё на
+          хуторе живёт енот, к которому многие приезжают отдельно.
+        </p>
+        <div class="split__stats">
+          <div><b>3</b><span>бани на дровах</span></div>
+          <div><b>2</b><span>гостевых номера</span></div>
+          <div><b>1</b><span>дружелюбный енот</span></div>
+        </div>
+        <p class="mt-link"><a class="link-arrow" href="hutor.html">Подробнее о хуторе →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭВЕНТ-ЛОКАЦИИ -->
+  <section class="section section--alt" id="events">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow ember">Праздники и события</span>
+        <h2>Пространства для мероприятий</h2>
+        <p>Юбилей, корпоратив, семейный сбор или шашлык с друзьями — на хуторе есть площадка под любой формат.</p>
+      </div>
+      <div class="reveal" data-slider>
+        <div class="fslider__track">
+          <article class="ocard">
+            <div class="ocard__img"><img src="photos/besedka.jpg" alt="Беседки для шашлыка" loading="lazy"></div>
+            <div class="ocard__body">
+              <h3>Беседки для шашлыка</h3>
+              <div class="ocard__meta">до 10 человек · с 11:00 до 22:00</div>
+              <p>Крытые беседки в лесу с большим столом и мангальной зоной. Жарьте шашлык, а мы подскажем с дровами и углём.</p>
+              <div class="ocard__foot">
+                <div class="price"><b>9000 ₽</b><span> / день</span></div>
+                <button class="btn" data-book="Беседка для шашлыка">Забронировать</button>
+              </div>
+            </div>
+          </article>
+          <article class="ocard">
+            <div class="ocard__img"><img src="photos/h-pech.jpg" alt="Веранда и горница с печкой" loading="lazy"></div>
+            <div class="ocard__body">
+              <h3>Веранда и горница с печкой</h3>
+              <div class="ocard__meta">праздники · юбилеи · корпоративы</div>
+              <p>Веранда с длинным столом и горница с настоящей русской печкой — для мероприятий на весь день. Кухня хутора накроет стол.</p>
+              <div class="ocard__foot">
+                <div class="price"><b>от 15 000 ₽</b><span> / аренда</span></div>
+                <button class="btn" data-book="Веранда и горница">Забронировать</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="fslider__bar">
+          <span class="fslider__caption">Эвент-локации хутора</span>
+          <i class="fslider__line"></i>
+          <div class="fslider__nav">
+            <button aria-label="Назад" data-dir="-1"><span class="flip">→</span></button>
+            <button aria-label="Вперёд" data-dir="1">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БАНИ -->
+  <section class="section" id="bani">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow ember">Банный комплекс</span>
+        <h2>Три бани под разный формат отдыха</h2>
+        <p>
+          От уединённого вечера вдвоём до большой компании с камином.
+          Выбирайте по размеру и настроению — программа и атмосфера у каждой своя.
+        </p>
+      </div>
+      <div class="baths" data-bath-cards></div>
+      <div class="mt-2 reveal"><a class="link-arrow" href="bani.html">Все бани и цены →</a></div>
+    </div>
+  </section>
+
+  <!-- НОМЕРА -->
+  <section class="section section--alt" id="rooms">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow ember">Остаться на ночь</span>
+        <h2>Гостевые номера</h2>
+        <p>Попарились или отгуляли праздник — и никуда не едете: ночуете на хуторе, а утром вас ждёт самовар.</p>
+      </div>
+      <div class="reveal" data-slider>
+        <div class="fslider__track">
+          <article class="ocard">
+            <a class="ocard__img" href="nomer.html?id=standart"><img src="photos/h-bedroom1.jpg" alt="Номер «Стандарт»" loading="lazy"></a>
+            <div class="ocard__body">
+              <h3><a href="nomer.html?id=standart">Номер «Стандарт»</a></h3>
+              <div class="ocard__meta">для двоих · санузел · завтрак по запросу</div>
+              <p>Уютный номер в гостевом доме: тёплое дерево, мягкая кровать и тишина хутора за окном.</p>
+              <p class="ocard__more"><a class="link-arrow" href="nomer.html?id=standart">Подробнее →</a></p>
+              <div class="ocard__foot">
+                <div class="price"><b>5500 ₽</b><span> / ночь</span></div>
+                <button class="btn" data-book="Номер «Стандарт»">Забронировать</button>
+              </div>
+            </div>
+          </article>
+          <article class="ocard">
+            <a class="ocard__img" href="nomer.html?id=semeyny"><img src="photos/h-bedroom2.jpg" alt="Номер «Большой» (семейный)" loading="lazy"></a>
+            <div class="ocard__body">
+              <h3><a href="nomer.html?id=semeyny">Номер «Большой» (семейный)</a></h3>
+              <div class="ocard__meta">для семьи · до 4 гостей</div>
+              <p>Просторный семейный номер — места хватит и взрослым, и детям. Утром — самовар и завтрак.</p>
+              <p class="ocard__more"><a class="link-arrow" href="nomer.html?id=semeyny">Подробнее →</a></p>
+              <div class="ocard__foot">
+                <div class="price"><b>7000 ₽</b><span> / ночь</span></div>
+                <button class="btn" data-book="Номер «Большой» (семейный)">Забронировать</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="fslider__bar">
+          <span class="fslider__caption">Номера хутора</span>
+          <i class="fslider__line"></i>
+          <div class="fslider__nav">
+            <button aria-label="Назад" data-dir="-1"><span class="flip">→</span></button>
+            <button aria-label="Вперёд" data-dir="1">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОСОБЕННОСТИ (слайдер) -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="fslider reveal" data-slider>
+        <div class="fslider__track">
+          <article class="fslide"><img src="photos/hero.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>3 бани на дровах у реки</h3></article>
+          <article class="fslide"><img src="photos/b-tub-autumn.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Купели с травами и цветами</h3></article>
+          <article class="fslide"><img src="photos/veniki.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Веники вяжем и запариваем сами</h3></article>
+          <article class="fslide"><img src="photos/h-pech.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Еда из традиционной русской печи</h3></article>
+          <article class="fslide"><img src="photos/b-fire-terrace.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Очаг и подвесные кресла над прудом</h3></article>
+          <article class="fslide"><img src="photos/banya-inside.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Парения от банщика</h3></article>
+          <article class="fslide"><img src="photos/raccoon.jpg" alt="" loading="lazy"><div class="fslide__shade"></div><h3>Встреча с енотом</h3></article>
+        </div>
+        <div class="fslider__bar">
+          <span class="fslider__caption">Ключевые особенности хутора</span>
+          <i class="fslider__line"></i>
+          <div class="fslider__nav">
+            <button aria-label="Назад" data-dir="-1"><span class="flip">→</span></button>
+            <button aria-label="Вперёд" data-dir="1">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КУХНЯ -->
+  <section class="section section--alt" id="kitchen">
+    <div class="container">
+      <div class="fmenu reveal">
+        <div class="fmenu__intro">
+          <span class="eyebrow ember">Кухня</span>
+          <h2 class="fmenu__title">Традиционная<br><em>хуторская кухня</em></h2>
+          <p class="fmenu__text">
+            Готовим сами — в русской печи, на огне и на углях. Завтрак
+            к утреннему пару и большой хуторской обед для всей компании.
+          </p>
+          <div class="fmenu__tabs">
+            <button class="ftab ftab--on" data-tab="breakfast" aria-pressed="true">
+              <span class="ftab__circle" aria-hidden="true"><img src="photos/n-table.jpg" alt="" loading="lazy"></span>
+              <span class="ftab__label">Завтрак<small>от 350 ₽ / гость</small></span>
+            </button>
+            <button class="ftab" data-tab="lunch" aria-pressed="false">
+              <span class="ftab__circle" aria-hidden="true"><img src="photos/kitchen-fish.jpg" alt="" loading="lazy"></span>
+              <span class="ftab__label">Обед<small>от 2500 ₽ / гость</small></span>
+            </button>
+          </div>
+          <p class="fmenu__note">Предоплата 50% — не менее чем за сутки.</p>
+        </div>
+        <div class="fmenu__photo">
+          <img src="photos/kitchen-table.jpg" alt="Хуторской стол с закусками" loading="lazy">
+          <div class="fmenu__caption">Меню хуторской кухни<br><span>заказ вместе с бронью бани</span></div>
+        </div>
+      </div>
+
+      <div class="fmenu__board" data-board="breakfast">
+        <div class="fgroup">
+          <h3>Хуторской завтрак</h3>
+          <ul>
+            <li><b>Яишенка «всего по чуть-чуть»</b><span>яйца, помидорки, ветчина, сыр, зелень — подаётся на сковородочке</span></li>
+            <li><b>Яйцо пашот</b><span>два яичка на белом хлебе с подушкой из шпината, соусом и икрой минтая или паштетом</span></li>
+            <li><b>Кашка-овсяночка</b><span>на молоке, со сливочным маслицем, корицей и вареньем</span></li>
+            <li><b>Горячие бутерброды</b></li>
+            <li><b>Заварной кофе / чёрный чай</b></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fmenu__board" data-board="lunch" hidden>
+        <div class="fgroup">
+          <h3>Первые блюда</h3>
+          <ul>
+            <li><b>Щи хуторские со сметаной</b><span>на курином бульоне, с говядиной</span></li>
+            <li><b>Уха русская</b><span>из свежей речной и морской рыбы, на угле и водочке</span></li>
+            <li><b>Супчик лёгкий</b><span>с лапшой и яичками</span></li>
+          </ul>
+        </div>
+        <div class="fgroup">
+          <h3>Вторые блюда</h3>
+          <ul>
+            <li><b>Рёбрышки свиные запечёные</b></li>
+            <li><b>Мясо с овощами</b><span>томлённое в горшочке</span></li>
+            <li><b>Мясо на сковороде</b><span>индейка, свинина, баранина или говядина с фасолью</span></li>
+            <li><b>Буженина</b></li>
+            <li><b>Мясо «по-французски»</b></li>
+            <li><b>Говядина «по-бургундски»</b></li>
+            <li><b>Форель</b><span>стейки на апельсиновой подушке</span></li>
+            <li><b>Шашлык</b></li>
+          </ul>
+        </div>
+        <div class="fgroup">
+          <h3>Гарниры</h3>
+          <ul>
+            <li><b>Картошечка жареная с грибочками</b></li>
+            <li><b>Картошечка отварная</b><span>распаренная в сливочном масле с укропчиком</span></li>
+            <li><b>Кашка гречневая</b><span>с морковочкой и лучком</span></li>
+            <li><b>Драники со сметанкой</b></li>
+            <li><b>Овощи гриль</b></li>
+            <li><b>Картофельное пюре</b></li>
+          </ul>
+        </div>
+        <div class="fgroup">
+          <h3>К столу</h3>
+          <ul>
+            <li><b>Салат из свежих овощей</b><span>сырные и колбасные нарезки</span></li>
+            <li><b>Баранки, пряники, печеньки</b><span>конфетки, варенье, мёд</span></li>
+            <li><b>Чай из трав и фруктов</b><span>по собственному секретному рецепту</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЕНОТ -->
+  <section class="section">
+    <div class="container">
+      <div class="raccoon reveal">
+        <div class="ph ph--img"><img src="photos/raccoon.jpg" alt="Енот — резидент хутора" loading="lazy"></div>
+        <div class="raccoon__body">
+          <span class="eyebrow">Резидент хутора</span>
+          <h2 class="raccoon__title">Знакомьтесь — наш енот</h2>
+          <p>Дружелюбный, любопытный и очень обаятельный. Его можно покормить вкусняшками, погладить и сделать пару кадров. Море позитива и детям, и взрослым.</p>
+          <div class="raccoon__price"><button class="btn" data-book="Встреча с енотом">Записаться на встречу</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ДЕД-ТРАВОВЕД -->
+  <section class="section" id="travnik">
+    <div class="container">
+      <div class="raccoon reveal">
+        <div class="ph ph--img"><img src="photos/ded.jpg" alt="Травы и веники хуторского травоведа" loading="lazy"></div>
+        <div class="raccoon__body">
+          <span class="eyebrow ember">Хуторской травник</span>
+          <h2 class="raccoon__title">Дед-травовед — хранитель хуторских трав</h2>
+          <p>На хуторе живёт свой травовед — дед, который сам собирает травы для веников, купелей и чая. Расскажет, какая трава для лёгкого пара, какая для здоровья, а какая просто для доброго настроения.</p>
+          <p>С ним можно прогуляться по лесу, узнать секреты банных веников или посидеть за иван-чаем и послушать хуторские истории.</p>
+          <div class="raccoon__price"><button class="btn" data-book="Встреча с дедом-травоведом">Записаться к травоведу</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОЧЕМУ К НАМ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Почему к нам</span>
+        <h2>Всё для спокойного отдыха</h2>
+      </div>
+      <div class="features reveal">
+        <div class="feature"><span class="num">01</span><p>Бани на дровах с живым камином</p></div>
+        <div class="feature"><span class="num">02</span><p>Река и природа прямо за окном</p></div>
+        <div class="feature"><span class="num">03</span><p>Баню занимаете целиком — никаких соседей</p></div>
+        <div class="feature"><span class="num">04</span><p>Встреча с енотом для всей семьи</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ГАЛЕРЕЯ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Атмосфера</span>
+        <h2>Как это выглядит вживую</h2>
+      </div>
+      <div class="gallery reveal">
+        <div class="ph ph--img g-wide"><img src="photos/b-tub-autumn.jpg" alt="Купель с апельсинами золотой осенью" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/veniki.jpg" alt="Банные веники и травы" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/m-tub-flowers.jpg" alt="Купель с полевыми цветами" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/b-fire-terrace.jpg" alt="Очаг на террасе над прудом" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/h-samovar.jpg" alt="Самовар на дровах" loading="lazy"></div>
+        <div class="ph ph--img g-wide"><img src="photos/b-winter.jpg" alt="Баня зимним вечером с гирляндами" loading="lazy"></div>
+        <div class="ph ph--img g-wide"><img src="photos/terrace-tub.jpg" alt="Купель с цветами на террасе с видом на лес" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/n-facade-winter.jpg" alt="Нижняя баня снаружи" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/h-living.jpg" alt="Гостиная с камином в гостевом доме" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/b-parnaya.jpg" alt="Парная с печью в большой бане" loading="lazy"></div>
+        <div class="ph ph--img"><img src="photos/m-swing.jpg" alt="Качели на веранде малой бани" loading="lazy"></div>
+        <div class="ph ph--img g-wide"><img src="photos/tub-ferns.jpg" alt="Купель с папоротником" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦИТАТА -->
+  <section class="section section--alt">
+    <div class="container quote reveal">
+      <span class="eyebrow ember center">Прямая речь</span>
+      <blockquote>
+        Хорошая баня — это не про квадратные метры, а про
+        <em>тепло, тишину и воду рядом</em>. Мы сделали место, куда хочется возвращаться.
+      </blockquote>
+      <cite>Хозяева хутора на Медвенке</cite>
+    </div>
+  </section>
+
+  <div data-river></div>
+
+  <div data-contact data-eyebrow="Контакты" data-heading="Ждём к нам в гости"
+       data-text="Оставьте заявку или позвоните — подскажем свободные даты и поможем выбрать баню."></div>
+
+</main>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
 </html>

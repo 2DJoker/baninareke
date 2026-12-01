@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Памятка гостю — Хутор Русский лес</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="pamyatka">
+<!-- Памятки для бань — для печати (по одной на лист A5).
+     pamyatka.html — все три, pamyatka.html?id=malaya — одна. -->
+<main class="pam-page">
+  <div class="container">
+    <div class="section-head pam-page__head no-print">
+      <span class="eyebrow ember">Для бань</span>
+      <h1>Памятка гостю</h1>
+      <p>Номер сотрудников и цены на допы — по одной памятке в каждую баню. Камин есть в Большой и Нижней бане, костёр — только у Нижней, у реки.</p>
+      <div class="hero__cta"><button class="btn btn--solid" id="print-btn">Распечатать</button></div>
+    </div>
+    <div class="pam-grid" id="pam-list"></div>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  (function () {
+    var id = new URLSearchParams(location.search).get("id");
+    var list = BATHS.filter(function (b) { return !id || b.id === id; });
+    if (!list.length) list = BATHS;
+    document.getElementById("pam-list").innerHTML = list.map(function (b) { return pamyatkaHTML(b, true); }).join("");
+    document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+  })();
+</script>
+</body>
+</html>
